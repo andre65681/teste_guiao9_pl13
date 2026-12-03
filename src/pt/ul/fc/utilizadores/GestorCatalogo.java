@@ -15,12 +15,6 @@ public class GestorCatalogo {
 
     public static void escreverLote() {
         System.out.println("A escrever lote");
-        // Este compasso de espera so existe para simular muito trabalho. Deve ser retirado antes de publicar
-        // o codigo. Senao o programa fica muito lento...
-        long fim = System.nanoTime() + 10000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void guardarPerfil() {

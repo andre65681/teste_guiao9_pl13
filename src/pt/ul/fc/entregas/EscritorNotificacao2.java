@@ -25,6 +25,6 @@ public class EscritorNotificacao2 {
         CalculadorFornecedor.carregarArmazem();
         // TODO: Esta pausa é só para depuração. Mudar para 0 quando
         // acabarem os testes, senão fica tudo lentíssimo.
-        EscritorConfiguracao.ordenarImposto(5_000);
+        EscritorConfiguracao.ordenarImposto(0);
     }
 }

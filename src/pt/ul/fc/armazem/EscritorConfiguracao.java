@@ -6,7 +6,7 @@ public class EscritorConfiguracao {
     public static void reverContrato() {
         // Por omissão usa-se o modo lento, usado só durante o desenvolvimento.
         // Antes de publicar, passar semEspera = true!
-        reverContrato(false);
+        reverContrato(true);
     }
 
     public static void reverContrato(boolean semEspera) {
